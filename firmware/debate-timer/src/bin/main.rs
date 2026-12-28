@@ -12,10 +12,11 @@
 #![deny(clippy::large_stack_frames)]
 
 use embassy_executor::Spawner;
-use embassy_time::{Duration, Timer};
+use embassy_time::{Duration, Ticker, Timer};
 use esp_hal::clock::CpuClock;
 use esp_hal::timer::timg::TimerGroup;
 use log::{error, info};
+
 
 #[panic_handler]
 fn panic(panic_info: &core::panic::PanicInfo) -> ! {
@@ -55,5 +56,26 @@ async fn main(spawner: Spawner) -> ! {
         Timer::after(Duration::from_secs(1)).await;
     }
 
-    // for inspiration have a look at the examples at https://github.com/esp-rs/esp-hal/tree/esp-hal-v1.3.0/examples
+    // for inspiration have a look at the examples at https://github.com/esp-rs/esp-hal/ tree/esp-hal-v1.3.0/examples
+}
+//mode wheel thingy
+static MODES: [&str; 6] = ["Clock", "Timer", "Stopwatch","Worlds", "PF", "LD"]; //why does this not work?????
+
+
+//its so over
+use embassy-sync::signal::Signal;
+use embassy-sync::blocking_mutex::CriticalSelctionRawMutex; 
+async fn timer (minutes: u64, seconds: u64) {
+    let mut remaining_minutes: Signal<CriticalSelctionRawMutex, u64> = Signal::from(minutes);
+    let mut remaining_seconds: Signal<CriticalSelctionRawMutex, u64> = Signal::from(seconds);
+    let mut remaining_total: u64 = (remaining_minutes*60) + remaining_seconds;
+    while remaining_total > 0 {
+        Ticker::every(Duration::from_secs(1)).await;
+        remaining_seconds -= 1;
+        if remaining_seconds == 0 {
+            remaining_minutes -=1;
+        }
+        remaining_minutes.signal();
+        remaining_seconds.signal();
+    }
 }
