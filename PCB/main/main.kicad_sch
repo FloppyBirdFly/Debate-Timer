@@ -2879,7 +2879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "easyeda2kicad:BUZ-SMD_L12.0-W12.0_FUET-1230"
 			(at 95.885 110.49 90)
 			(hide yes)
 			(show_name no)
