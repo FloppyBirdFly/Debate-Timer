@@ -33,6 +33,8 @@ static_cell      = "2.1.1"
 heapless = "0.9.4"
 embedded-graphics = "0.8.2"
 mipidsi = "0.10.0"
+embedded-hal-bus = "0.3.0"
+embassy-futures = "0.1.2"
 
 
 # For fine tuning these settings, please refer to https://doc.rust-lang.org/cargo/reference/profiles.html
