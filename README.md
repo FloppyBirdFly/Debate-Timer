@@ -25,7 +25,8 @@ I used KiCad to design my PCB.
 ### CAD
 ![Image of the CAD/Timer](Assets/PCB.png)
 *Image of the timer without the screen*
-I did the CAD in Onshape
+I did the CAD in Onshape. 
+Link to [Onshape File](https://cad.onshape.com/documents/b46db1f3fbc812d4d1245c3a/w/b77fedbad8a7b3762fdbc662/e/b57a028504271f72a864b65b?renderMode=0&uiState=6b37302d5b1b6b5b0a578bb9)
 
 ### Controls
 Counting buttons from left to right
