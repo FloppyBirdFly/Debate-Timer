@@ -10,7 +10,7 @@
     reason = "nightly clippy renamed `large_stack_frames` to `large_unopt_stack_frames`; the old name works on both"
 )]
 #![deny(clippy::large_stack_frames)]
-//thank you almindor on github for the display intialization!!! made it way easier
+
 use embassy_executor::Spawner;
 use embassy_time::{Duration, Ticker, Timer};
 use embedded_graphics::mono_font::MonoTextStyle;
@@ -78,6 +78,7 @@ async fn main(spawner: Spawner) -> ! {
     esp_rtos::start(timg0.timer0);
 
     info!("Embassy initialized!");
+    //thank you almindor on GitHub for the display initialization!!! made it way easier
     let io = Io::new(p.GPIO, p.IO_MUX);
     // Disable the RTC and TIMG watchdog timers
     let mut rtc = Rtc::new(p.LPWR);
