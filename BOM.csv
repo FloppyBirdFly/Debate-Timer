@@ -1,0 +1,31 @@
+Item Name,Retailer,Price Per Unit ($),Qty,Line Total ($),Product Link,Notes
+Kalih Low Profile Winter Mini,Aliexpress,$1.0900,1,$1.09,https://www.aliexpress.us/item/3256811352161028.html,Pack of 10
+M2x0.4 Nuts,Aliexpress,$0.0196,55,$1.08,https://www.aliexpress.us/item/2255800416538696.html,Pack of 55
+Battery,Amazon,$9.4900,1,$9.49,https://www.amazon.com/EEMB-Battery-Rechargeable-Connector-Certified/dp/B095W6742D/,
+"Enclosure (8001 translucent resin, no fine sanding)",JLCPCB,$6.4600,1,$6.46,https://jlc3dp.com/3d-printing-quote,
+"PCB (Black, Leaded HASL)",JLCPCB,$0.4000,5,$2.00,,
+JLCPCB New User Coupon,JLCPCB,-$10.0000,1,-$10.00,N/A,
+JLCPCB Shipping,JLCPCB,$10.6800,1,$10.68,N/A,
+2.4in TFT Display (HS HS24S010B),LCSC,$5.8800,1,$5.88,https://www.lcsc.com/product-detail/C5329587.html,
+Seeed Studio XIAO ESP32-C3,LCSC,$6.6100,1,$6.61,https://www.lcsc.com/product-detail/C18212168.html,
+200k Resistors (GiantOhm GR0805F200KT5G00),LCSC,$0.0025,100,$0.25,https://www.lcsc.com/product-detail/C49652999.html,MOQ 100
+M2x8 Phillips Screws,LCSC,$0.0012,100,$0.12,https://www.lcsc.com/product-detail/C357394.html,MOQ 100
+12x12mm Passive Piezo Buzzer (FUET-1230),LCSC,$0.4930,2,$0.99,https://www.lcsc.com/product-detail/C391037.html,"IMPORTANT: The 2nd is just a spare, only 1 is required"
+Display Male Connector (2.54mm pitch 10x1),LCSC,$0.0474,10,$0.47,,MOQ 10
+JST SMD Male Connector,LCSC,$0.2055,3,$0.62,https://www.lcsc.com/product-detail/C295747.html,MOQ 3
+LCSC Shipping,LCSC,$11.5200,1,$11.52,N/A,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+Grand Total:,$47.26,,,,,
