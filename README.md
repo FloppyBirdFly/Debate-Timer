@@ -1,8 +1,8 @@
 # Debate-Timer
 
-##Overview
+## Overview
 
-###Description
+### Description
 
 Debate timer is a premium timer for competitive debaters. 
 
